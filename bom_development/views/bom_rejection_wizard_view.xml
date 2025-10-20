@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_bom_rejection_wizard_form" model="ir.ui.view">
+        <field name="name">bom.rejection.wizard.form</field>
+        <field name="model">bom.rejection.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Provide Rejection Reason">
+                <p class="text-muted">
+                    Mohon berikan alasan yang jelas untuk penolakan. Informasi ini akan dicatat dan dapat dilihat oleh desainer untuk perbaikan.
+                </p>
+                
+                <field name="rejection_reason" nolabel="1" 
+                       placeholder="Contoh: Komponen XYZ sudah tidak tersedia, mohon cari penggantinya..."/>
+                
+                <footer>
+                    <button name="action_confirm_rejection" string="Confirm Rejection" type="object" class="btn-danger" data-hotkey="q"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel" data-hotkey="z"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

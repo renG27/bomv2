@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_bom_development_user,access.bom.development.user,model_bom_development,group_rd_user,1,1,1,1
+access_bom_development_line_user,access.bom.development.line.user,model_bom_development_line,group_rd_user,1,1,1,1
+access_bom_eco_user,access.bom.eco.user,model_bom_eco,group_rd_user,1,1,1,1
+access_bom_eco_line_user,access.bom.eco.line.user,model_bom_eco_line,group_rd_user,1,1,1,1
+access_bom_rejection_wizard,access.bom.rejection.wizard,model_bom_rejection_wizard,group_rd_user,1,1,1,1
